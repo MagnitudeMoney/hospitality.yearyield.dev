@@ -1,0 +1,9 @@
+# Hospitality
+
+What will my shifts bring in this year?
+
+Busy and quiet shifts, wages and tips, tip-out, and what comes in cash or by card.
+
+- Not open yet. A person can ask for it at https://hospitality.yearyield.dev/ and get an email when it opens.
+- Every industry: https://yearyield.dev/llms.txt
+- Made by Magnitude Inc., as part of OpenOrigin (https://openorigin.sh).
